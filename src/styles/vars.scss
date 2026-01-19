@@ -1,0 +1,12 @@
+/* 全局样式变量 - 基于 375px 设计稿 */
+$primary-gold: #D4AF37; // 更有质感的金色
+$primary-blue: #a3d7ff; // 激活态蓝色
+$bg-dark: #0B0E14;      // 基础极夜黑
+$bg-card: rgba(28, 31, 38, 0.6); // 毛玻璃卡片基色
+$text-main: #FFFFFF;
+$text-secondary: rgba(255, 255, 255, 0.6);
+$text-hint: rgba(255, 255, 255, 0.4);
+
+/* 边距与间距 - 375 标准 */
+$safe-top: 100rpx; // 模拟刘海屏状态栏
+$page-padding: 40rpx;

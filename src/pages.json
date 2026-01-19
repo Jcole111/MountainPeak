@@ -1,0 +1,111 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/landing/landing",
+      "style": {
+        "navigationBarTitleText": "Peak Sense",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/explore/explore",
+      "style": {
+        "navigationBarTitleText": "探索",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/witness/witness",
+      "style": {
+        "navigationBarTitleText": "见证",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/history/history",
+      "style": {
+        "navigationBarTitleText": "足迹",
+        "navigationBarBackgroundColor": "#0B0E14",
+        "navigationBarTextStyle": "white",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人",
+        "navigationBarBackgroundColor": "#0B0E14",
+        "navigationBarTextStyle": "white",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "subpkg",
+      "pages": [
+        {
+          "path": "ar-mode/ar-mode",
+          "style": {
+            "navigationBarTitleText": "AR 识别",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "detail/detail",
+          "style": {
+            "navigationBarTitleText": "山峰详情",
+            "navigationBarBackgroundColor": "#0B0E14",
+            "navigationBarTextStyle": "white"
+          }
+        }
+      ]
+    }
+  ],
+  "tabBar": {
+    "color": "#94a3b8",
+    "selectedColor": "#D4AF37",
+    "backgroundColor": "#0B0E14",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/landing/landing",
+        "text": "见证",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/explore/explore",
+        "text": "探索",
+        "iconPath": "static/icons/explore.png",
+        "selectedIconPath": "static/icons/explore-active.png"
+      },
+      {
+        "pagePath": "pages/history/history",
+        "text": "足迹",
+        "iconPath": "static/icons/history.png",
+        "selectedIconPath": "static/icons/history-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "个人",
+        "iconPath": "static/icons/profile.png",
+        "selectedIconPath": "static/icons/profile-active.png"
+      }
+    ]
+  },
+
+
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "Peak Sense",
+    "navigationBarBackgroundColor": "#0B0E14",
+    "backgroundColor": "#0B0E14"
+  }
+}

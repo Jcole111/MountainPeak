@@ -1,0 +1,56 @@
+
+/* 
+ * 全局样式 
+ * 注意：变量 $primary-gold 等由 uni.scss 注入，此处无需再次引入 vars.scss
+ */
+/* 隐藏原生 TabBar (主要针对 H5 端的彻底隐藏) */
+uni-tabbar {
+  display: none !important;
+}
+
+page {
+  background-color: $bg-dark;
+  color: $text-main;
+  font-family: 'PingFang SC', 'Helvetica Neue', 'Helvetica', 'STHeitiSC-Light', 'Arial', sans-serif;
+  line-height: normal;
+}
+
+/* 通用工具类 */
+.glass {
+  background: $bg-card;
+  backdrop-filter: blur(40rpx);
+  -webkit-backdrop-filter: blur(40rpx);
+  border: 2rpx solid rgba(255, 255, 255, 0.08);
+}
+
+.title-serif {
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-col-center {
+  @extend .flex-center;
+  flex-direction: column;
+}
+
+/* 隐藏滚动条 */
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* 渐变遮罩 */
+.vignette {
+  background: radial-gradient(circle at center, transparent 0%, rgba(11, 14, 20, 0.4) 60%, rgba(11, 14, 20, 0.9) 100%);
+}
+
+.bottom-gradient {
+  background: linear-gradient(to top, $bg-dark 0%, transparent 100%);
+}

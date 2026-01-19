@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+unpackage/
+
+# IDE and System files
+.DS_Store
+.idea/
+.vscode/
+
+# Python scripts and cache
+__pycache__/
+*.pyc
+# compress_images.py
+# compress_to_jpeg.py
+# generate_icons.py
+
+# Local env files
+.env.local
+.env.*.local
